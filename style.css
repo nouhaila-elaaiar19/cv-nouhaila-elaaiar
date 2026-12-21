@@ -1,0 +1,592 @@
+/* =================================
+   1. GENERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fa;
+    color: #263747;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   2. HEADER AND NAVIGATION
+================================= */
+
+header {
+    background-color: #ffffff;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    color: #247d78;
+    font-size: 23px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #263747;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #247d78;
+}
+
+
+/* =================================
+   3. MAIN LAYOUT
+================================= */
+
+main {
+    width: 86%;
+    max-width: 1200px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+
+/* =================================
+   4. GENERAL SECTIONS
+================================= */
+
+section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+section h2 {
+    color: #263747;
+    font-size: 23px;
+    margin-bottom: 18px;
+    border-bottom: 3px solid #a8e4d8;
+    padding-bottom: 10px;
+}
+
+section p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+
+/* =================================
+   5. ACCUEIL / HERO
+================================= */
+
+#accueil {
+    grid-column: 1 / 3;
+    background-color: #142f49;
+    color: white;
+    min-height: 280px;
+    padding: 45px 55px;
+
+    display: grid;
+    grid-template-columns: 1fr 220px;
+    grid-template-rows: auto auto auto auto auto;
+    align-items: center;
+    column-gap: 30px;
+}
+
+#accueil h1 {
+    grid-column: 1;
+    grid-row: 1;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin-bottom: 5px;
+    color: white;
+}
+
+#accueil h3 {
+    grid-column: 1;
+    grid-row: 2;
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 8px;
+    color: #d8e7ef;
+}
+
+#accueil p {
+    grid-column: 1;
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #e4edf3;
+}
+
+#accueil p:first-of-type {
+    grid-row: 3;
+}
+
+#accueil p:nth-of-type(2) {
+    grid-row: 4;
+}
+
+.profile-photo {
+    grid-column: 2;
+    grid-row: 1 / 6;
+
+    width: 185px;
+    height: 185px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 50%;
+    border: 6px solid #a8e4d8;
+
+    justify-self: center;
+}
+
+.button {
+    grid-column: 1;
+    grid-row: 5;
+
+    display: inline-block;
+    width: fit-content;
+
+    background-color: #a8e4d8;
+    color: #142f49;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    padding: 10px 20px;
+    border-radius: 5px;
+
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: white;
+    transform: translateY(-2px);
+}
+
+
+/* =================================
+   6. A PROPOS
+================================= */
+
+#apropos {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+#apropos p {
+    text-align: justify;
+    line-height: 1.9;
+}
+
+
+/* =================================
+   7. FORMATION
+================================= */
+
+#formation {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+article {
+    margin-bottom: 18px;
+}
+
+article h3 {
+    color: #247d78;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+article p {
+    color: #465565;
+}
+
+
+/* =================================
+   8. EXPERIENCES
+================================= */
+
+#experience {
+    grid-column: 2;
+    grid-row: 3;
+}
+
+#experience ul {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+#experience li {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+
+/* =================================
+   9. COMPETENCES
+================================= */
+
+#competences {
+    grid-column: 2;
+    grid-row: 2;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    align-content: start;
+}
+
+#competences h2 {
+    grid-column: 1 / 3;
+}
+
+#competences article {
+    margin: 0;
+}
+
+#competences article h3 {
+    font-size: 14px;
+}
+
+#competences ul {
+    list-style: none;
+}
+
+#competences li {
+    display: inline-block;
+    background-color: #e0f3ef;
+    color: #247d78;
+
+    padding: 5px 9px;
+    margin: 3px;
+
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+
+/* =================================
+   10. PROJETS
+================================= */
+
+#projets {
+    grid-column: 1 / 3;
+    grid-row: 4;
+
+    background-color: #f0f2f8;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+#projets h2 {
+    grid-column: 1 / 5;
+}
+
+#projets article {
+    background-color: white;
+    border-radius: 7px;
+    padding: 18px;
+
+    border: 1px solid #e4e8ee;
+    transition: 0.3s;
+}
+
+#projets article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.10);
+}
+
+#projets article h3 {
+    color: #247d78;
+    font-size: 15px;
+}
+
+#projets article p {
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   11. LANGUES
+================================= */
+
+#langues {
+    grid-column: 1 / 3;
+    grid-row: 5;
+}
+
+#langues ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+}
+
+#langues li {
+    background-color: #e0f3ef;
+    color: #247d78;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+
+/* =================================
+   12. CONTACT
+================================= */
+
+#contact {
+    grid-column: 1 / 3;
+    grid-row: 6;
+
+    background-color: #142f49;
+    color: white;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+
+    padding: 35px;
+}
+
+#contact h2 {
+    grid-column: 1 / 3;
+    color: white;
+    border-bottom: 2px solid #a8e4d8;
+}
+
+.contact-intro {
+    grid-column: 1;
+    color: #e0e8ef;
+}
+
+.email-contact {
+    grid-column: 1;
+    color: white;
+}
+
+.email-contact a {
+    color: #a8e4d8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.email-contact a:hover {
+    text-decoration: underline;
+}
+
+
+/* =================================
+   13. CONTACT FORM
+================================= */
+
+#contact form {
+    grid-column: 2;
+    grid-row: 2 / 4;
+
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+
+    width: 100%;
+}
+
+#contact form label {
+    color: white;
+    font-size: 13px;
+}
+
+#contact form input,
+#contact form textarea {
+    width: 100%;
+    padding: 10px;
+
+    border: 1px solid #d5dce5;
+    border-radius: 4px;
+
+    background-color: white;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+#contact form textarea {
+    resize: vertical;
+}
+
+#contact form input:focus,
+#contact form textarea:focus {
+    outline: none;
+    border-color: #a8e4d8;
+}
+
+#contact form button {
+    width: fit-content;
+
+    background-color: #a8e4d8;
+    color: #142f49;
+
+    padding: 10px 22px;
+    margin-top: 8px;
+
+    border: none;
+    border-radius: 4px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#contact form button:hover {
+    background-color: white;
+}
+
+
+/* =================================
+   14. FOOTER
+================================= */
+
+footer {
+    background-color: #142f49;
+    color: white;
+
+    text-align: center;
+    padding: 25px;
+
+    margin-top: 30px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+
+/* =================================
+   15. RESPONSIVE DESIGN
+================================= */
+
+@media screen and (max-width: 850px) {
+
+    main {
+        width: 94%;
+    }
+
+    #projets {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #projets h2 {
+        grid-column: 1 / 3;
+    }
+
+    #competences {
+        grid-template-columns: 1fr;
+    }
+
+    #competences h2 {
+        grid-column: 1;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+        width: 94%;
+    }
+
+    #accueil {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    #accueil h1 {
+        font-size: 30px;
+    }
+
+    .profile-photo {
+        width: 150px;
+        height: 150px;
+        margin-bottom: 20px;
+        order: -1;
+    }
+
+    .button {
+        margin: 10px auto 0;
+    }
+
+    #competences {
+        display: block;
+    }
+
+    #competences article {
+        margin-bottom: 20px;
+    }
+
+    #projets {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    #projets h2 {
+        grid-column: 1;
+    }
+
+    #contact {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #contact form {
+        width: 100%;
+    }
+
+    #langues ul {
+        flex-direction: column;
+    }
+}
